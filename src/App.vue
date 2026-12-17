@@ -25,7 +25,7 @@
             <option value="work">Work</option>
             <option value="health">Health</option>
             <option value="personal">Personal</option>
-            <option value="study">Study</option>
+            <option value="study">Study汉语</option>
           </select>
           <button class="add-btn" type="submit">添加</button>
         </form>
