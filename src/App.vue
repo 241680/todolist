@@ -19,7 +19,7 @@
             v-model="newTodoText"
             class="add-input"
             type="text"
-            placeholder="添加一个新任务..."
+            placeholder="添加乘除一个新任务..."
           />
           <select v-model="newTodoTag" class="add-select">
             <option value="work">Work</option>
